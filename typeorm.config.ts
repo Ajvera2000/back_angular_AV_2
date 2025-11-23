@@ -5,7 +5,7 @@ const env = process.env.NODE_ENV || 'development';
 
 config({
     override: true,
-    path: `env.${env}`,
+    path: `.env.${env}`,
     debug: true,
 })
 

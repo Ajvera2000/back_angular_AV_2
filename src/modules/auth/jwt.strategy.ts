@@ -8,10 +8,15 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
         super({
             jwtFromRequest: ExtractJwt.fromAuthHeaderAsBearerToken(),
             ignoreExpiration: false,
-            secretOrKey: 'MI_CODIGO_SECRETO',
+            secretOrKey: 'MI CODIGO SECRETO', // ← Mismo secreto que en auth.module.ts
         });
     }
+    
     async validate(payload: any) {
-        return { userId: payload.sub, username: payload.username };
-    } 
+        // Se ajusta al payload que estás generando actualmente
+        return { 
+            userId: payload.id,     // ← de tu payload { id: 1 }
+            email: payload.email,   // ← de tu payload { email: "admin@gmail.com" }
+        };
+    }
 }

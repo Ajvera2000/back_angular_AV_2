@@ -14,13 +14,14 @@ async function bootstrap() {
 
   //Swagger
   const config = new DocumentBuilder()
-  .setTitle('Cats example')
-  .setDescription('The product API description')
+  .addBearerAuth()
+  .setTitle('Backend API Nest')
+  .setDescription('Backend API Nest')
   .setVersion('1.0')
-  .addTag('product')
+  .addTag('API Rest')
   .build();
   const document = SwaggerModule.createDocument(app, config);
   SwaggerModule.setup('api', app, document);
-  await app.listen(process.env.PORT ?? 3000);
+  await app.listen(3000);
 }
 bootstrap();

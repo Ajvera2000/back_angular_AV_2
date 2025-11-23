@@ -1,12 +1,14 @@
-import {IsEmail, IsNotEmpty, MaxLength, MinLength} from "class-validator";
-import {User} from "../interfaces/user.interface";
+import { IsEmail, IsNotEmpty, MinLength } from "class-validator";
 
-export class LoginAuthDto implements User {
-@IsEmail()
-@IsNotEmpty()
-email: string;
-@MinLength(6)  
-@MaxLength(255)
-@IsNotEmpty()
-  password: string;
+export class LoginAuthDto {
+    @IsEmail()
+    @IsNotEmpty()
+    email: string;
+    
+    @MinLength(6)
+    @IsNotEmpty()
+    password: string;
+
+    // Agregar name como opcional si lo envías en el login
+    name?: string;
 }

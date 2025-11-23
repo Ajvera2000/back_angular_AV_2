@@ -4,6 +4,7 @@ import { CategoriaController } from './categoria.controller';
 import { categoriaProviders } from './entities/categoria.provider';
 import { DatabaseModule } from '../../database/database.module';
 
+
 @Module({
   imports: [DatabaseModule],
   controllers: [CategoriaController],

@@ -6,12 +6,9 @@ export class Cliente {
   id: number;
 
   @Column()
-  nombre_completo: string;
+  nombre: string;
 
   @Column()
-  dni: string;
+  detalle: string;
 
-  @Column()
-  telefono: string;
-  
 }
