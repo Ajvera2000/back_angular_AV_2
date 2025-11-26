@@ -21,7 +21,7 @@ import { PedidoModule } from './modules/pedido/pedido.module';
       port: 5432,
       username: 'postgres', 
       password: '12345', 
-      database: 'backend_domenicaespinosa', 
+      database: 'back_nest_angular', 
       entities: [__dirname + '/**/*.entity{.ts,.js}'],
       synchronize: true,
     }),
